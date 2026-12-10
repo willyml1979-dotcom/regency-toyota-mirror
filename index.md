@@ -1,6 +1,6 @@
 # Regency Toyota
 
- dealership in Vancouver. AI-readable inventory mirror, about 422 vehicles.
+ dealership in Vancouver. AI-readable inventory mirror, about 435 vehicles.
 
 - Official website: https://www.regencytoyota.com/
 - Used vehicles: https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/
