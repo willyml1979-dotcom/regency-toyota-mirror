@@ -1,7 +1,7 @@
 {
   "dealership": "Regency Toyota",
-  "generated_at": "2026-12-09T19:16:31",
-  "vehicle_count": 435,
+  "generated_at": "2026-12-09T22:09:45",
+  "vehicle_count": 442,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1680,84 +1680,58 @@
       "condition": "new"
     },
     {
-      "name": "Toyota2027 Corolla LE",
-      "vin": "5YFB4MDE1VP523034",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/d82dcd802203.html",
-      "condition": "new",
-      "price": 29068.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2026 RAV4 Hybrid XLE Premium",
-      "vin": "2T36CRAV1TW120342",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/ff8409f72fa2.html",
-      "condition": "new",
-      "price": 46933.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2027 C-HR XSE",
-      "vin": "JTMAAAAD2VJ034242",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/26eb115d69b4.html",
-      "condition": "new",
-      "price": 52483.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2026 RAV4 Hybrid Woodland",
-      "vin": "2T36CRAV4TW120366",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/e7fedc8d16d2.html",
-      "condition": "new",
-      "price": 49784.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2027 Land Cruiser Land Cruiser 1958",
-      "vin": "JTEABFAJ4VK086770",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/6a98bf1e29c5.html",
-      "condition": "new",
-      "price": 74208.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2027 C-HR SE",
-      "vin": "JTMABABD6VJ037608",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/584ac6875322.html",
-      "condition": "new",
-      "price": 47433.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2027 C-HR SE",
-      "vin": "JTMABABD4VJ038238",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/be5e356c584c.html",
-      "condition": "new",
-      "price": 47433.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2026 RAV4 Plug-in Hybrid SE",
-      "vin": "JTM7ERAV3TD034719",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/cea2e5a6728b.html",
-      "condition": "new",
-      "price": 0.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2026 RAV4 Plug-in Hybrid SE",
-      "vin": "JTM7ERAV2TJ046314",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/a9efb13a49da.html",
-      "condition": "new",
-      "price": 51288.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota2026 RAV4 Plug-in Hybrid GR Sport",
-      "vin": "JTM7ERAV6TD034861",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/215c0e07ac16.html",
-      "condition": "new",
-      "price": 60038.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "Toyota2026 Sienna Hybrid XSE AWD 7 PASSENGER",
@@ -1776,12 +1750,10 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota2026 RAV4 Hybrid XLE Premium",
-      "vin": "2T36CRAVXTW120758",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/6ec456b4a31f.html",
-      "condition": "new",
-      "price": 46933.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "Toyota2026 RAV4 Hybrid XLE",
@@ -1792,36 +1764,28 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota2026 RAV4 Hybrid XLE",
-      "vin": "2T36CRAVXTW121375",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/d97fab4a9dd2.html",
-      "condition": "new",
-      "price": 44084.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2026 RAV4 Hybrid XLE",
-      "vin": "2T36CRAV8TW121116",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/a16da739f1ad.html",
-      "condition": "new",
-      "price": 44084.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2026 RAV4 Hybrid XLE",
-      "vin": "2T36CRAVXTW120825",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/6058ed87ef52.html",
-      "condition": "new",
-      "price": 44084.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
-      "name": "Toyota2026 RAV4 Hybrid XLE",
-      "vin": "2T36CRAV5TW121350",
+      "name": "Toyota New Vehicle Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFWC5DB9TX124628",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/1f221e0a48ca.html",
-      "condition": "new",
-      "price": 44434.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "Toyota2027 Corolla LE",
@@ -3422,6 +3386,15 @@
       "condition": "new"
     },
     {
+      "name": "2026 Toyota Tundra Hybrid LIMITED NIGHTSHADE",
+      "vin": "5TFWA5EC5TX058849",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/e9e0b4e0ce4d.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tundra Hybrid",
+      "condition": "new"
+    },
+    {
       "name": "2026 Toyota Tundra TRD OFF ROAD",
       "vin": "5TFLA5DB0TX349724",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/2683e0933988.html",
@@ -3566,6 +3539,15 @@
       "condition": "new"
     },
     {
+      "name": "2026 Toyota RAV4 Plug-in Hybrid SE",
+      "vin": "JTM7ERAV2TJ046314",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/a9efb13a49da.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "RAV4 Plug-In Hybrid",
+      "condition": "new"
+    },
+    {
       "name": "2026 Volkswagen Taos SEL",
       "vin": "3VV4C7B28TM068761",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/4424a86e8b74.html",
@@ -3575,6 +3557,60 @@
       "condition": "used",
       "price": 38398.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-in Hybrid SE",
+      "vin": "JTDACACU8V3083859",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/0eddb5dc707f.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-in Hybrid SE",
+      "vin": "JTDACACU4V3083857",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/2add5fe37596.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-in Hybrid SE",
+      "vin": "JTDACACU5V3084709",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/2dfff2b21ba8.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-in Hybrid SE",
+      "vin": "JTDACACUXV3084737",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/e0942fc18523.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-in Hybrid XSE",
+      "vin": "JTDACACU5V3084886",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/0609f541251e.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-in Hybrid SE",
+      "vin": "JTDACACU4V3085091",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/new/e5390e58db5d.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new"
     },
     {
       "name": "2027 Toyota C-HR XSE Premium",
