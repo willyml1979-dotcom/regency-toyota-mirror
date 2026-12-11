@@ -1,7 +1,7 @@
 {
   "dealership": "Regency Toyota",
-  "generated_at": "2026-12-09T22:09:45",
-  "vehicle_count": 442,
+  "generated_at": "2026-12-10T21:45:44",
+  "vehicle_count": 446,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -21,6 +21,12 @@
       "name": "Used Inventoryat Regency Toyota Vancouver",
       "vin": "5YFBPMBE1NP332465",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/d4e22bd50306.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/e313ca3731d3.html",
       "condition": "used"
     },
     {
@@ -110,13 +116,79 @@
     {
       "name": "Used Inventoryat Regency Toyota Vancouver",
       "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/a90a445df7d1.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/c38590ae3310.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/c92a6dc3917a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/15c2a6d027bd.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/95c4739b7194.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/0a4b2d5ca9b6.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/a33e992ec62a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/bc6120564f28.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/9c665fbc97a6.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/287b9aa40bef.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/7c82e7774f8d.html",
       "condition": "used"
     },
     {
       "name": "Used Inventoryat Regency Toyota Vancouver",
       "vin": "5YFBPMBE1NP332465",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/e5b2921722bd.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Regency Toyota Vancouver",
+      "vin": "5TFKB5AA3PX023667",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/f2368213e200.html",
       "condition": "used"
     },
     {
@@ -2301,17 +2373,6 @@
       "condition": "used"
     },
     {
-      "name": "2013 Toyota Corolla CE",
-      "vin": "2T1BU4EE3DC037919",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/7c82e7774f8d.html",
-      "year": 2013,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "used",
-      "price": 11493.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2014 Toyota Venza",
       "vin": "4T3BA3BBXEU060182",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/0593a841dfae.html",
@@ -2359,17 +2420,6 @@
       "condition": "used"
     },
     {
-      "name": "2017 Acura RDXBase",
-      "vin": "5J8TB4H73HL809214",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/95c4739b7194.html",
-      "year": 2017,
-      "make": "Acura",
-      "model": "RDX",
-      "condition": "used",
-      "price": 23398.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Subaru Outback2.5i 2.5i PZEV",
       "vin": "4S4BSDACXH3369215",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/9683b9a72838.html",
@@ -2399,17 +2449,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Audi A5 QuattroPrestige",
-      "vin": "WAUCNCF53JA010534",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/e313ca3731d3.html",
-      "year": 2018,
-      "make": "Audi",
-      "model": "A5",
-      "condition": "used",
-      "price": 22398.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Audi Q5 Progressiv Progressiv",
       "vin": "WA1ENAFY0J2160213",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/d22c3130a1f9.html",
@@ -2419,15 +2458,13 @@
       "condition": "used"
     },
     {
-      "name": "2018 Lexus Lexus IS",
+      "name": "2018 Lexus IS300 AWD Luxury",
       "vin": "JTHC81D26J5029805",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/f799e044d387.html",
       "year": 2018,
       "make": "Lexus",
-      "model": "Lexus IS",
-      "condition": "used",
-      "price": 31998.0,
-      "price_currency": "CAD"
+      "model": "IS300 AWD Luxury",
+      "condition": "used"
     },
     {
       "name": "2018 Nissan MuranoPlatinum",
@@ -2490,17 +2527,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Lexus LX 570",
-      "vin": "JTJDY7AX2M4349817",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/f2368213e200.html",
-      "year": 2021,
-      "make": "Lexus",
-      "model": "LX",
-      "condition": "used",
-      "price": 93398.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Mazda CX-30 2.5 S",
       "vin": "3MVDMBDL0MM206569",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/fc54cb0a5796.html",
@@ -2539,6 +2565,15 @@
       "condition": "used"
     },
     {
+      "name": "2021 Toyota HighlanderXLE XLE",
+      "vin": "5TDGZRBH9MS527629",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/86ccaacb5fba.html",
+      "year": 2021,
+      "make": "Toyota",
+      "model": "Highlander",
+      "condition": "used"
+    },
+    {
       "name": "2021 Toyota Corolla Hatchback CVT",
       "vin": "JTNK4MBE1M3139907",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/9ebbc0f5a52c.html",
@@ -2550,15 +2585,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Volvo Xc90 T8 Recharge R-Design",
+      "name": "2021 Volvo Xc90 T8 Recharge R-Design R-Design",
       "vin": "YV4BR0CM8M1674682",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/46ee571113fb.html",
       "year": 2021,
       "make": "Volvo",
       "model": "XC90",
-      "condition": "used",
-      "price": 41398.0,
-      "price_currency": "CAD"
+      "condition": "used"
     },
     {
       "name": "2022 Toyota Corolla LE CVT",
@@ -2576,6 +2609,15 @@
       "year": 2022,
       "make": "Toyota",
       "model": "Highlander",
+      "condition": "used"
+    },
+    {
+      "name": "2022 Toyota RAV4 XLE AWD XLE",
+      "vin": "2T3R1RFV3NC322177",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/397f12b78415.html",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "RAV4",
       "condition": "used"
     },
     {
@@ -2630,34 +2672,21 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mazda CX-502.5 Turbo",
-      "vin": "7MMVABDY0PN109036",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/15c2a6d027bd.html",
-      "year": 2023,
-      "make": "Mazda",
-      "model": "CX-502.5 Turbo",
-      "condition": "used",
-      "price": 36398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Mazda Mazda3",
-      "vin": "3MZBPAC79PM369253",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/287b9aa40bef.html",
-      "year": 2023,
-      "make": "Mazda",
-      "model": "Mazda3",
-      "condition": "used",
-      "price": 25398.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Toyota Corolla Hybrid SE AWD",
       "vin": "JTDBDMHE3P3002953",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/a127e9154483.html",
       "year": 2023,
       "make": "Toyota",
       "model": "Corolla Hybrid",
+      "condition": "used"
+    },
+    {
+      "name": "2023 Toyota RAV4 Prime XSE AWD",
+      "vin": "JTMGB3FV6PD115105",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/e0330f0354ac.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "RAV4",
       "condition": "used"
     },
     {
@@ -2690,39 +2719,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota RAV4 Hybrid XLE AWD PREMIUM",
-      "vin": "2T3RWRFV9PW155763",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/a90a445df7d1.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "RAV4 Hybrid",
-      "condition": "used",
-      "price": 37493.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Toyota Corolla Hybrid SE AWD",
-      "vin": "JTDBDMHE3P3002953",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/0a4b2d5ca9b6.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Corolla Hybrid",
-      "condition": "used",
-      "price": 32493.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Toyota Tacoma 4x4 Double Cab 6A",
-      "vin": "3TYDZ5BN2PT032019",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/a33e992ec62a.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "used",
-      "price": 49493.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Toyota RAV4 XLE AWD",
       "vin": "2T3R1RFV4PC339220",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/ba94bc382344.html",
@@ -2751,17 +2747,6 @@
       "model": "Civic",
       "condition": "used",
       "price": 24398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Honda AccordHybrid Touring",
-      "vin": "1HGCY2F89RA800903",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/9c665fbc97a6.html",
-      "year": 2024,
-      "make": "Honda",
-      "model": "Accord Hybrid",
-      "condition": "used",
-      "price": 37398.0,
       "price_currency": "CAD"
     },
     {
@@ -2935,15 +2920,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota RAV4 Hybrid XLE AWD",
+      "name": "2024 Toyota RAV4 Hybrid XLE AWD XLE",
       "vin": "2T3RWRFVXRW224835",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/7c2b9e16b542.html",
       "year": 2024,
       "make": "Toyota",
       "model": "RAV4 Hybrid",
-      "condition": "used",
-      "price": 45398.0,
-      "price_currency": "CAD"
+      "condition": "used"
     },
     {
       "name": "2024 Volvo Xc90 Recharge Plus Bright Theme",
@@ -3083,17 +3066,6 @@
       "condition": "used"
     },
     {
-      "name": "2025 Toyota RAV4 XLE  Premium",
-      "vin": "2T3R1RFV6SW629420",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/bc6120564f28.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 44493.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Toyota Crown Signia Limited",
       "vin": "JTDACAAJ4S3012470",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/d85e2d12b9c6.html",
@@ -3157,6 +3129,15 @@
       "condition": "used"
     },
     {
+      "name": "2026 Toyota Corolla L CVT BPRBEC",
+      "vin": "5YFB4MDE2TP445733",
+      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/748bb567a524.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used"
+    },
+    {
       "name": "2026 Toyota 4Runner Hybrid PLATINUM Hybrid Platinum With Power Running Boards",
       "vin": "JTEVB5BRXT5035656",
       "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/ba71c0fbc470.html",
@@ -3173,17 +3154,6 @@
       "make": "Toyota",
       "model": "Corolla",
       "condition": "used"
-    },
-    {
-      "name": "2026 Toyota Crown Platinum",
-      "vin": "JTDAFAAF1T3013919",
-      "url": "https://willyml1979-dotcom.github.io/regency-toyota-mirror/used/c92a6dc3917a.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Crown",
-      "condition": "used",
-      "price": 60493.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2026 Toyota Camry Hybrid SE FWD",
